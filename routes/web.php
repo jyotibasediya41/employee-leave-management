@@ -8,6 +8,8 @@ Route::get('/', function () {
     return view('welcome');
 });
 
+//Redirect on the employee list page bydefault
+Route::get('/', [EmployeeController::class, 'index']);
 // Employee CRUD
 Route::resource('employees', EmployeeController::class);
 
